@@ -1,7 +1,7 @@
 # Python Programming Practical
 
-**Name:** <Animesh kushwaha>
-**Roll No:** <RU-25-10195>
+# Name: <Aditya raj>
+# Roll No: <RU-25-10110>
 
 | Unit | Questions Attempted |
 
